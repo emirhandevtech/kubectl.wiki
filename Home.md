@@ -1,3 +1,3 @@
 Welcome to the kubectl wiki!
 
-`[Package-Managers](https://github.com/emirhandevtech/kubectl/wiki/PackageManagers)`
+`[PackageManagers](https://github.com/emirhandevtech/kubectl/wiki/PackageManagers)`
