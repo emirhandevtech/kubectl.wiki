@@ -1,2 +1,2 @@
-Linux & MacOS >> HomeBrew
-Windows  >> Chocolatey
+* * >  Linux & MacOS >> HomeBrew
+* * >  Windows  >> Chocolatey
